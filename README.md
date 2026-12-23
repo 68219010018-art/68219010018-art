@@ -1,8 +1,5 @@
 <table>
   <tr>
-    <td width="180" align="center" valign="middle">
-      <img src="29409.png" width="160" height="160" style="border-radius: 50%; object-fit: cover;" alt="รูปโปรไฟล์"/>
-    </td>
     <td valign="middle">
       <h1>นางสาวอโนมา รอดหมวด (ANOMA RODMUAD)</h1>
       <p><b>นักศึกษาเทคโนโลยีสารสนเทศ | Information Technology Student</b></p>
