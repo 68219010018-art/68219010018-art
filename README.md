@@ -1,7 +1,7 @@
 <table>
   <tr>
     <td width="180" align="center" valign="middle">
-      <img src="https://via.placeholder.com/160?text=Profile+Photo" width="160" height="160" style="border-radius: 50%; object-fit: cover;" alt="รูปโปรไฟล์"/>
+      <img src="29409.png" width="160" height="160" style="border-radius: 50%; object-fit: cover;" alt="รูปโปรไฟล์"/>
     </td>
     <td valign="middle">
       <h1>นางสาวอโนมา รอดหมวด (ANOMA RODMUAD)</h1>
@@ -48,7 +48,7 @@
 
 | 🌐 Web Application Development | 🗄️ Database Management System |
 | :---: | :---: |
-| <img src="2617.jpg" width="100%" alt="Web App Project"/> | <img src="https://via.placeholder.com/400x250?text=Project+Image+2" width="100%" alt="Database Project"/> |
+| <img src="2617.jpg" width="50%" alt="Web App Project"/> | <img src="2618.jpg" width="50%" alt="Database Project"/> |
 | พัฒนาเว็บแอปพลิเคชันด้วย **HTML/CSS/Express** | ออกแบบและจัดการฐานข้อมูล **PostgreSQL & MySQL** |
 | [ดูโค้ด/ผลงาน](#) | [ดูโค้ด/ผลงาน](#) |
 
