@@ -1,33 +1,53 @@
+# นางสาวอโนมา รอดหมวด (ANOMA RODMUAD)
+**นักศึกษาเทคโนโลยีสารสนเทศ | Information Technology Student**
 
+📍 Krabi Town, Thailand | 📧 68219010018@kbtc.ac.th | 📞 093-485-6898
 
-# [นางสาวอโนมา รอดหมวด]
-
-
-📍 [Krabi Town, Thiland] | ✉️ [68219010018@kbtc.ac.th] | 📞 [0934856898]
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR-GITHUB-USERNAME)
-[![Website](https://img.shields.io/badge/Website-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://yourwebsite.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](#)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/68219010018-art)
+[![Website](https://img.shields.io/badge/Website-3B82F6?style=for-the-badge&logo=google-chrome&logoColor=white)](#)
 
 ---
 
-</div>
-
-## 📌 สรุปประวัติส่วนตัว (About Me)
-
-[กำลังศึกษาอยู่ที่วิทยาลัยเทคนิคกระบี่ ชั้นปวช.2 สาขาเทคโนโลยีสารสนเทศ]
+### 📌 สรุปประวัติส่วนตัว (About Me)
+กำลังศึกษาอยู่ที่วิทยาลัยเทคนิคกระบี่ ชั้นปวช.2 สาขาเทคโนโลยีสารสนเทศ มีความสนใจและมุ่งมั่นในการพัฒนาทักษะด้าน **Software Development**, **Programming** และการจัดการฐานข้อมูล เพื่อนำไปประยุกต์ใช้ในการทำงานจริง
 
 ---
 
-## 🛠️ ความเชี่ยวชาญและทักษะ (Technical Skills)
+### 🎓 ประวัติการศึกษา (Education)
+* **วิทยาลัยเทคนิคกระบี่ (Krabi Technical College)**
+  * ระดับชั้น: ปวช.2 (Current Student)
+  * สาขา: เทคโนโลยีสารสนเทศ (Information Technology)
+
+---
+
+### 🛠️ ความเชี่ยวชาญและทักษะ (Technical Skills)
 
 | หมวดหมู่ (Category) | ทักษะและความสามารถ (Skills & Tools) |
 | :--- | :--- |
-| **Languages** | `Python` `SQL` `HTML/CSS` |
-| **Frameworks** |  `Express`  |
-| **Databases** | `PostgreSQL` `MySQL`  |
-| **Cloud & DevOps** | `Git` |
+| **Languages** | `Python` `SQL` `HTML/CSS` `JavaScript` |
+| **Frameworks** | `Express` `Node.js` |
+| **Databases** | `PostgreSQL` `MySQL` |
+| **Cloud & DevOps** | `Git` `GitHub` |
+| **Tools** | `VS Code` `Docker basics` |
 
 ---
-<div align="center">
-</div>
+
+### 📂 โครงการและผลงาน (Projects)
+
+| 🌐 Web Application Development | 🗄️ Database Management System |
+| :---: | :---: |
+| <img src="https://via.placeholder.com/400x250?text=Project+Image+1" width="100%" alt="Web App Project"/> | <img src="https://via.placeholder.com/400x250?text=Project+Image+2" width="100%" alt="Database Project"/> |
+| พัฒนาเว็บแอปพลิเคชันด้วย **HTML/CSS/Express** | ออกแบบและจัดการฐานข้อมูล **PostgreSQL & MySQL** |
+| [ดูโค้ด/ผลงาน](#) | [ดูโค้ด/ผลงาน](#) |
+
+---
+
+### ⚖️ ทักษะด้านอื่นๆ (Soft Skills)
+การทำงานเป็นทีม (Teamwork) • การแก้ปัญหา (Problem Solving) • การเรียนรู้รวดเร็ว (Fast Learner)
+
+---
+
+### 👤 ข้อมูลส่วนตัว (Personal Info)
+* **สัญชาติ:** ไทย (Thai)
+* **ภาษา:** ไทย (เจ้าของภาษา), อังกฤษ (พื้นฐาน)
