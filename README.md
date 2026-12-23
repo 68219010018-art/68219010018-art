@@ -17,12 +17,12 @@
 </table>
 
 ---
-
-### 📌 สรุปประวัติส่วนตัว (About Me)
-กำลังศึกษาอยู่ที่วิทยาลัยเทคนิคกระบี่ ชั้นปวช.2 สาขาเทคโนโลยีสารสนเทศ มีความสนใจและมุ่งมั่นในการพัฒนาทักษะด้าน **Software Development**, **Programming** และการจัดการฐานข้อมูล เพื่อนำไปประยุกต์ใช้ในการทำงานจริง
 ### 👤 ข้อมูลส่วนตัว (Personal Info)
-* **สัญชาติ:** ไทย (Thai)
+* **สัญชาติ:** ไทย 
 * **ภาษา:** ไทย 
+กำลังศึกษาอยู่ที่วิทยาลัยเทคนิคกระบี่ ชั้นปวช.2 สาขาเทคโนโลยีสารสนเทศ มีความสนใจและมุ่งมั่นในการพัฒนาทักษะด้าน **Software Development**, **Programming** และการจัดการฐานข้อมูล เพื่อนำไปประยุกต์ใช้ในการทำงานจริง
+
+
 ---
 
 ### 🎓 ประวัติการศึกษา (Education)
@@ -48,8 +48,7 @@
 
 | 🌐 Web Application Development | 🗄️ Database Management System |
 | :---: | :---: |
-| <img src="https://via.placeholder.com/400x250?text=Project+Image+1" width="100%" alt="Web App Project"/> 
-| <img src="https://via.placeholder.com/400x250?text=Project+Image+2" width="100%" alt="Database Project"/> |
+| <img src="https://via.placeholder.com/400x250?text=Project+Image+1" width="100%" alt="Web App Project"/> | <img src="https://via.placeholder.com/400x250?text=Project+Image+2" width="100%" alt="Database Project"/> |
 | พัฒนาเว็บแอปพลิเคชันด้วย **HTML/CSS/Express** | ออกแบบและจัดการฐานข้อมูล **PostgreSQL & MySQL** |
 | [ดูโค้ด/ผลงาน](#) | [ดูโค้ด/ผลงาน](#) |
 
