@@ -49,7 +49,7 @@
 | 🌐 Web Application Development | 🗄️ Database Management System |
 | :---: | :---: |
 | <img src="2617.jpg" width="50%" alt="Web App Project"/> | <img src="2618.jpg" width="50%" alt="Database Project"/> |
-| พัฒนาเว็บแอปพลิเคชันด้วย **HTML/CSS/Express** | ออกแบบและจัดการฐานข้อมูล **PostgreSQL & MySQL** |
+| Google AI Essentials | Google Prompting Essentials |
 | [ดูโค้ด/ผลงาน](#) | [ดูโค้ด/ผลงาน](#) |
 
 ---
