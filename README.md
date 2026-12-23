@@ -48,7 +48,7 @@
 
 | 🌐 Web Application Development | 🗄️ Database Management System |
 | :---: | :---: |
-| <img src="https://via.placeholder.com/400x250?text=Project+Image+1" width="100%" alt="Web App Project"/> | <img src="https://via.placeholder.com/400x250?text=Project+Image+2" width="100%" alt="Database Project"/> |
+| <img src="2617.jpg" width="100%" alt="Web App Project"/> | <img src="https://via.placeholder.com/400x250?text=Project+Image+2" width="100%" alt="Database Project"/> |
 | พัฒนาเว็บแอปพลิเคชันด้วย **HTML/CSS/Express** | ออกแบบและจัดการฐานข้อมูล **PostgreSQL & MySQL** |
 | [ดูโค้ด/ผลงาน](#) | [ดูโค้ด/ผลงาน](#) |
 
